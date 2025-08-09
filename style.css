@@ -38,7 +38,7 @@ footer {
 
 .container {
     background-color: black;
-    width: 80%;
+    width: 95%;
 
     border-color: white;
     border-style: solid;
@@ -52,10 +52,6 @@ footer {
 
 .marginless {
     margin: 0px;
-}
-
-.main-trio{
-    
 }
 
 #portrait-div{
