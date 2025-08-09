@@ -1,0 +1,85 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    height: 98vh; /* This means "100% of viewport height" */
+
+    background-color: black;
+    background-image: url('https://media1.tenor.com/m/WkuQC7dwNa8AAAAd/space-wallpaper-stars-background.gif');
+    background-size: cover; /* makes it fill the whole screen dimensions*/
+    background-position: top; /* centers the img.. for some reason?? */
+    background-repeat: no-repeat; /* prevents tiling */
+
+    color: white;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    flex: 1;
+
+
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    background-color: black;
+    width: 80%;
+
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+    
+}
+
+.reduced-margins {
+    margin: 10px;
+}
+
+.marginless {
+    margin: 0px;
+}
+
+.main-trio{
+    
+}
+
+#portrait-div{
+    display: flex;
+    flex-basis: 128px; 
+   /* flex-basis */
+}
+
+#victim-name {
+    font-weight: bold;
+    scale: 1.5;
+}
+
+#victim-portrait {
+    border-radius: 100px;
+    scale: 1.5;
+}
+
+#random-button {
+    border-style: solid;
+    border-color: rgb(196, 159, 59);
+    border-width: 3px;
+    border-radius: 4px;
+
+    scale: 1.5;
+    height: 40px;
+}
